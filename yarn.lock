@@ -1324,10 +1324,10 @@
   resolved "https://registry.yarnpkg.com/@discoveryjs/json-ext/-/json-ext-0.5.7.tgz#1d572bfbbe14b7704e0ba0f39b74815b84870d70"
   integrity sha512-dBVuXR082gk3jsFp7Rd/JI4kytwGHecnCoTtXFb7DB6CNHp4rg5k1bhg0nWdLGLnOV71lmDzGQaLMy8iPLY0pw==
 
-"@elastic/charts@^53.1.1":
-  version "53.1.1"
-  resolved "https://registry.yarnpkg.com/@elastic/charts/-/charts-53.1.1.tgz#bb5bd97d8f845dc2e30cc5238e04c1efbe56a157"
-  integrity sha512-DYZCcD26hSS3AIKJ13YAhzqY3q1uFECxgYnPCv++NIlsVGGPR5L09qUYpilhGrpbI95IwlkPT2LtZBEUGFYzTw==
+"@elastic/charts@^54.0.0":
+  version "54.0.0"
+  resolved "https://registry.yarnpkg.com/@elastic/charts/-/charts-54.0.0.tgz#97e19c87c94d4282c12440e9d5703048232bc2b8"
+  integrity sha512-gyAgBrRKRg+QxaOluAy1tJXm3gv95IuZRL+/QMUR7tuAwqfD+Bi3eFUoqMhVJCRmhYJa2iDmLMjb7Mkb7HZJgw==
   dependencies:
     "@popperjs/core" "^2.4.0"
     bezier-easing "^2.1.0"
